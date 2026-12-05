@@ -1,0 +1,17 @@
+{
+    "name": "Advent of Code",
+    "dockerFile": "Dockerfile",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-vscode.powershell",
+                "esbenp.prettier-vscode",
+                "oderwat.indent-rainbow"
+            ],
+            "settings": {
+                "terminal.integrated.defaultProfile.linux": "pwsh"
+            }
+        }
+    },
+    "remoteUser": "1000"
+}
